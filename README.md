@@ -1,74 +1,253 @@
-# Mason Command Center
+┌────────────────────────────────────────────┐
+│            Mason Command Center            │
+│                                            │
+│         [Large Dashboard Screenshot]       │
+│                                            │
+└────────────────────────────────────────────┘
 
-A modern desktop productivity hub for developers featuring notes, project management, planning, system monitoring, AI chat, settings, backups, and quick-launch tools. Built with Python and CustomTkinter.
 
-## Current Version
 
-`1.0.0`
+# ⬢ Mason Command Center
 
-## Status
+> The developer workspace built by developers, for developers.
 
-Phase 10 prepares Mason Command Center for its first stable release. The Hex Command UI is frozen and the project now includes release checks, packaging scripts, and PyInstaller build configuration.
+A modern desktop productivity hub built with **Python** and **CustomTkinter**, designed to centralize notes, projects, AI assistance, system monitoring, and developer tools into one beautiful application.
 
-## Features
+---
 
-- Hex Command desktop UI
-- Startup splash experience
-- Mason Notes workspace
-- Mason Projects workspace
-- Mason AI Chat with Ollama-ready service and offline fallback
-- Mason Launcher for tools, URLs, folders, and commands
-- Live System Monitor
-- Persistent Settings
-- Local data backup
-- Health-check, smoke-test, and release-check scripts
-- PyInstaller packaging setup
+## Preview
 
-## Run Locally
+> *(Add screenshots here after uploading them to GitHub)*
+
+```
+[ Dashboard Screenshot ]
+
+[ Notes ]
+
+[ Projects ]
+
+[ AI Chat ]
+
+[ System Monitor ]
+```
+
+---
+
+# Features
+
+## 🏠 Dashboard
+
+- Modern Hex Command interface
+- Responsive dashboard
+- Startup splash screen
+- Scrollable cards
+- Live workspace overview
+
+---
+
+## 📝 Mason Notes
+
+- Rich note editor
+- Auto save
+- Search
+- Tags
+- Favorites
+- Local storage
+
+---
+
+## 📁 Mason Projects
+
+- Project management
+- Progress tracking
+- GitHub repository links
+- Local project folders
+- Status monitoring
+
+---
+
+## 🤖 Mason AI
+
+- Ollama integration
+- AI chat workspace
+- Offline support
+- Future multi-model support
+
+---
+
+## 🚀 Launcher
+
+Launch applications
+
+Launch folders
+
+Open websites
+
+Run commands
+
+Favorite shortcuts
+
+---
+
+## 📊 System Monitor
+
+Live CPU
+
+Memory
+
+Disk
+
+Network
+
+Developer environment
+
+Docker status
+
+Ollama status
+
+Battery information
+
+---
+
+## ⚙ Settings
+
+Persistent configuration
+
+Theme
+
+AI settings
+
+Startup preferences
+
+Backups
+
+Autosave
+
+---
+
+# Tech Stack
+
+- Python 3.12+
+- CustomTkinter
+- SQLite
+- psutil
+- Pillow
+- Ollama
+
+---
+
+# Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/TripZeroLabs/Mason-Command-Center.git
+```
+
+Enter the project
+
+```bash
+cd Mason-Command-Center
+```
+
+Create a virtual environment
 
 ```bash
 python3 -m venv .venv
+```
+
+Activate
+
+Linux
+
+```bash
 source .venv/bin/activate
+```
+
+Windows
+
+```powershell
+.venv\Scripts\activate
+```
+
+Install dependencies
+
+```bash
 pip install -r requirements.txt
+```
+
+Run
+
+```bash
 python main.py
 ```
 
-## Developer Checks
+---
 
-```bash
-python scripts/smoke_test.py
-python scripts/health_check.py
-python scripts/release_check.py
+# Version
+
+Current Stable Release
+
+```
+v1.0.0
 ```
 
-## Build Release
+---
 
-```bash
-pip install -r requirements-dev.txt
-./scripts/build_linux.sh
+# Roadmap
+
+## Version 1.1
+
+- GitHub integration
+- Calendar
+- Markdown preview
+- Plugin framework
+
+## Version 1.2
+
+- Database browser
+- Terminal panel
+- Multiple AI providers
+- Theme marketplace
+
+## Future
+
+- Mason Cloud Sync
+- Team collaboration
+- Mobile companion app
+- Homeschool integration
+
+---
+
+# Project Structure
+
 ```
-
-Windows PowerShell:
-
-```powershell
-pip install -r requirements-dev.txt
-.\scripts\build_windows.ps1
-```
-
-## Project Structure
-
-```text
 app/
-├── core/
-├── database/
-├── models/
-├── services/
-├── ui/
-├── utils/
-├── views/
-└── widgets/
+assets/
+data/
+docs/
+scripts/
+tests/
 ```
 
-## UI Freeze
+---
 
-The Hex Command UI is frozen after `v0.2.8`. New work should focus on features, bug fixes, data functionality, diagnostics, and release readiness.
+# License
+
+MIT License
+
+---
+
+# Developed By
+
+## TripZero Labs
+
+Building modern desktop software powered by Python and AI.
+
+---
+
+## ⭐ Support
+
+If you like the project, consider giving it a star on GitHub.
+
+It helps support future development.
