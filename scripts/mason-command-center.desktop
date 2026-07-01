@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Mason Command Center
+Comment=Hex Command developer workspace
+Exec=python3 main.py
+Terminal=false
+Categories=Development;Utility;

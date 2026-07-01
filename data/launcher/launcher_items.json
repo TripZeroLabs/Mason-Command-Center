@@ -1,0 +1,80 @@
+[
+  {
+    "item_id": "ab668d4c-3ac3-4cd6-83dc-30a231f9ac7f",
+    "name": "VS Code",
+    "command": "code .",
+    "item_type": "Command",
+    "description": "Open the current project workspace in Visual Studio Code.",
+    "icon": "\u2318",
+    "is_pinned": true,
+    "created_at": "2026-07-01T16:05:57",
+    "updated_at": "2026-07-01T16:05:57",
+    "launch_count": 0,
+    "last_launched_at": ""
+  },
+  {
+    "item_id": "b83544b7-66e6-4252-ba47-402fbe7ef0f6",
+    "name": "Terminal",
+    "command": "gnome-terminal",
+    "item_type": "Command",
+    "description": "Open a new terminal session.",
+    "icon": ">_",
+    "is_pinned": true,
+    "created_at": "2026-07-01T16:05:57",
+    "updated_at": "2026-07-01T16:05:57",
+    "launch_count": 0,
+    "last_launched_at": ""
+  },
+  {
+    "item_id": "a5707e69-d44f-4885-9a70-e4e2f05a8aa0",
+    "name": "Projects Folder",
+    "command": "/home/tripzero/Projects",
+    "item_type": "Folder",
+    "description": "Open your main projects directory.",
+    "icon": "\u25b1",
+    "is_pinned": true,
+    "created_at": "2026-07-01T16:05:57",
+    "updated_at": "2026-07-01T16:05:57",
+    "launch_count": 0,
+    "last_launched_at": ""
+  },
+  {
+    "item_id": "5c56d82b-f461-4209-b45e-261cdf32db78",
+    "name": "GitHub",
+    "command": "https://github.com/TripZeroLabs",
+    "item_type": "URL",
+    "description": "Open the TripZero Labs GitHub organization.",
+    "icon": "GH",
+    "is_pinned": true,
+    "created_at": "2026-07-01T16:05:57",
+    "updated_at": "2026-07-01T16:05:57",
+    "launch_count": 0,
+    "last_launched_at": ""
+  },
+  {
+    "item_id": "a1a3c4ee-d16d-41a3-affa-9388dd2493c1",
+    "name": "ChatGPT",
+    "command": "https://chatgpt.com/",
+    "item_type": "URL",
+    "description": "Open ChatGPT in your browser.",
+    "icon": "AI",
+    "is_pinned": true,
+    "created_at": "2026-07-01T16:05:57",
+    "updated_at": "2026-07-01T16:05:57",
+    "launch_count": 0,
+    "last_launched_at": ""
+  },
+  {
+    "item_id": "815995ef-b881-49e2-8861-e4eaa96ebee4",
+    "name": "Ollama",
+    "command": "ollama list",
+    "item_type": "Command",
+    "description": "Check installed local AI models.",
+    "icon": "\u25c8",
+    "is_pinned": false,
+    "created_at": "2026-07-01T16:05:57",
+    "updated_at": "2026-07-01T16:05:57",
+    "launch_count": 0,
+    "last_launched_at": ""
+  }
+]

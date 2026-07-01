@@ -1,0 +1,44 @@
+[
+  {
+    "project_id": "55cdbdb3520046d6a0b72833473adf6f",
+    "name": "Mason Command Center",
+    "status": "In Progress",
+    "description": "Daily developer dashboard for notes, projects, planning, AI chat, launchers, and system status.",
+    "version": "0.4.0",
+    "repository_url": "https://github.com/TripZeroLabs/Mason-Command-Center",
+    "local_path": "~/Projects/Mason-Command-Center",
+    "notes": "Phase 4 adds a real projects workspace while keeping the Hex Command UI frozen.",
+    "progress": 40,
+    "pinned": true,
+    "created_at": "2026-07-01T16:02:29.180007",
+    "updated_at": "2026-07-01T16:02:29.180009"
+  },
+  {
+    "project_id": "dff80bee01524564a9d5e643c1309ff2",
+    "name": "Mason Vault",
+    "status": "Testing",
+    "description": "Desktop file organization app and packaging reference for future Mason releases.",
+    "version": "1.0.2",
+    "repository_url": "https://github.com/TripZeroLabs/Mason-Organizer",
+    "local_path": "~/Projects/Mason-Vault",
+    "notes": "Use as a reference for PyInstaller packaging and GitHub release notes.",
+    "progress": 85,
+    "pinned": true,
+    "created_at": "2026-07-01T16:02:29.180017",
+    "updated_at": "2026-07-01T16:02:29.180017"
+  },
+  {
+    "project_id": "521fb347b13b4735810e62e4a09912dd",
+    "name": "Homeschool OS",
+    "status": "Planning",
+    "description": "Future flagship homeschool planning, state compliance, curriculum, and AI tutor platform.",
+    "version": "0.1.0",
+    "repository_url": "",
+    "local_path": "",
+    "notes": "Early concept only. Keep curriculum research and feature planning in Mason Notes.",
+    "progress": 10,
+    "pinned": false,
+    "created_at": "2026-07-01T16:02:29.180022",
+    "updated_at": "2026-07-01T16:02:29.180022"
+  }
+]

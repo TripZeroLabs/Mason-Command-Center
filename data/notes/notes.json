@@ -1,0 +1,26 @@
+[
+  {
+    "note_id": "a8ecc710acc745a3bd09442b4fffabd8",
+    "title": "Mason Command Center Ideas",
+    "content": "# Mason Command Center Ideas\n\n- Build Mason Notes\n- Connect notes to projects\n- Add local AI summaries\n- Add launcher buttons for daily tools\n",
+    "tags": [
+      "mason",
+      "ideas"
+    ],
+    "pinned": true,
+    "created_at": "2026-07-01T19:28:31.356490",
+    "updated_at": "2026-07-01T19:28:31.356494"
+  },
+  {
+    "note_id": "f8176f8ea8374e638cc3b0957ca508f0",
+    "title": "TripZero Labs Roadmap",
+    "content": "# TripZero Labs Roadmap\n\n## Current focus\n- Mason Vault\n- Mason Command Center\n- Homeschool OS planning\n",
+    "tags": [
+      "tripzero",
+      "roadmap"
+    ],
+    "pinned": false,
+    "created_at": "2026-07-01T19:28:31.356524",
+    "updated_at": "2026-07-01T19:28:31.356524"
+  }
+]

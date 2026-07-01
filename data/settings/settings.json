@@ -1,0 +1,14 @@
+{
+  "settings_id": "3cb73ba6-2c2f-4658-99ec-bcbf8c668fd5",
+  "user_display_name": "Dylan",
+  "startup_view": "Home",
+  "default_ai_model": "llama3.2",
+  "include_notes_context": true,
+  "include_projects_context": true,
+  "autosave_interval_seconds": 30,
+  "backup_enabled": true,
+  "backup_folder": "data/backups",
+  "confirm_delete": true,
+  "show_splash_screen": true,
+  "updated_at": "2026-07-01T16:42:32"
+}
